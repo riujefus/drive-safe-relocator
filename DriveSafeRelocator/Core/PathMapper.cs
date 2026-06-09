@@ -29,8 +29,10 @@ public static class PathMapper
         string relative;
         if (source.Length >= 2 && source[1] == ':')
         {
-            // Strip the drive letter + colon, keep leading backslash (e.g. "\Qt")
-            relative = source[2..];
+            // Include drive letter as folder name: C:\Qt → \C\Qt → D:\C\Qt
+            string sourceDriveLetter = source[0].ToString();
+            string pathAfterDrive = source[2..]; // e.g. "\Qt" or "\\Qt"
+            relative = $"\\{sourceDriveLetter}{pathAfterDrive}"; // e.g. "\C\Qt"
         }
         else if (source.StartsWith("\\") || source.StartsWith("/"))
         {

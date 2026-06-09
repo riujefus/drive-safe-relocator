@@ -7,10 +7,6 @@ obj/
 *.csproj.user
 *.DotSettings.user
 
-# Build output
-build/output/
-build/publish/
-
 # IDE
 .vs/
 .vscode/
@@ -33,4 +29,11 @@ NuGet.config
 *.exe
 *.pdb
 *.dll
-!build/output/*.exe
+
+# Test projects
+DsrTest/
+DsrTest.bak/
+*deprecated*
+*_tail.cs
+tail_part.cs
+*test_result*

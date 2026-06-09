@@ -4,7 +4,7 @@ namespace DriveSafeRelocator.Core;
 
 /// <summary>
 /// Safety rules engine — blocks system folders, detects app types, assigns warning levels.
-/// FIXED v3.1: Dynamic system root detection (no more hardcoded C:\).
+/// v1.0.0: Dynamic system root detection (no more hardcoded C:\).
 /// </summary>
 public static class SafetyGuard
 {

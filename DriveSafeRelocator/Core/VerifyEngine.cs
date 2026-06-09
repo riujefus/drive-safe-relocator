@@ -4,7 +4,7 @@ namespace DriveSafeRelocator.Core;
 
 /// <summary>
 /// Verifies integrity between source and target — compares file count, total size, and folder structure.
-/// FIXED v3.1: Per-file try/catch to prevent UnauthorizedAccessException from crashing entire verify.
+/// v1.0.0: Per-file try/catch to prevent UnauthorizedAccessException from crashing entire verify.
 /// </summary>
 public static class VerifyEngine
 {
