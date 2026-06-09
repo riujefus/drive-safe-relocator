@@ -1,0 +1,36 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+*.csproj.user
+*.DotSettings.user
+
+# Build output
+build/output/
+build/publish/
+
+# IDE
+.vs/
+.vscode/
+*.sln.ide/
+
+# Logs
+logs/
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# NuGet
+packages/
+*.nupkg
+NuGet.config
+
+# Runtime
+*.exe
+*.pdb
+*.dll
+!build/output/*.exe

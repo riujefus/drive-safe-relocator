@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>DriveSafeRelocator</AssemblyName>
+    <RootNamespace>DriveSafeRelocator</RootNamespace>
+    <Description>Safe relocation tool for Windows applications using COPY â†’ VERIFY â†’ JUNCTION workflow</Description>
+    <Version>1.0.0</Version>
+    <Authors>DriveSafeRelocator</Authors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="Microsoft.WindowsAPICodePack.Shell" Version="1.1.0" />
+  </ItemGroup>
+
+</Project>
